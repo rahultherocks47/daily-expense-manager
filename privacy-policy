@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – RD - Daily Expense Manager</title>
+  <style>
+    :root {
+      --bg: #F6F4EC;
+      --surface: #FFFEFA;
+      --ink: #25352D;
+      --green: #244F3C;
+      --muted: #6E786E;
+      --border: #E5E5DA;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    .card {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      color: var(--green);
+      font-size: 26px;
+    }
+    .meta {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    h2 {
+      margin: 22px 0 8px;
+      color: var(--green);
+      font-size: 17px;
+    }
+    p, li {
+      font-size: 15px;
+      margin: 0 0 10px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 0 0 12px;
+    }
+    a { color: var(--green); }
+    .footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      App: <strong>RD - Daily Expense Manager</strong> &bull;
+      Developer: <strong>hustler</strong> &bull;
+      Effective Date: December 18, 2026
+    </p>
+
+    <p>
+      This Privacy Policy explains how <strong>hustler</strong> handles information
+      when you use the <strong>RD - Daily Expense Manager</strong> mobile application.
+    </p>
+
+    <h2>1. Data We Collect</h2>
+    <p>
+      <strong>Nanakshahi Calendar 2027 works completely offline and does not collect, access,
+      transmit, or share any personal or sensitive user data.</strong>
+    </p>
+    <ul>
+      <li>No user accounts, sign-ups, or logins are required.</li>
+      <li>No analytics, advertising, or third-party tracking SDKs are used.</li>
+      <li>No location, contacts, camera, microphone, or device identifiers are accessed.</li>
+    </ul>
+
+    <h2>2. Local On-Device Storage</h2>
+    <p>
+      The app stores calendar data (SQLite) and your language preference (Punjabi or English)
+      locally on your device. This information never leaves your device and is not accessible
+      to the developer or any third party.
+    </p>
+
+    <h2>3. Data Sharing &amp; Third Parties</h2>
+    <p>
+      We do not sell, rent, or share any user information with third parties. If you choose to
+      open external links (such as email support or the Google Play Store), those services are
+      governed by their own privacy policies.
+    </p>
+
+    <h2>4. Data Retention &amp; Deletion</h2>
+    <p>
+      Because no personal data is collected or stored on external servers, there is no remote
+      data to retain or delete. You can remove all locally stored app preferences at any time
+      by clearing the app's storage in your device settings or uninstalling the app.
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      This app is suitable for general audiences and does not knowingly collect any personal
+      information from children under 13 (or the applicable age in your jurisdiction).
+    </p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy if the app's features change in the future. Any updates
+      will be posted on this page with a revised effective date.
+    </p>
+
+    <h2>7. Contact Us</h2>
+    <p>
+      If you have any questions about this Privacy Policy, please contact:<br />
+      <strong>[hustler]</strong><br />
+      Email: <a href="mailto:eoffice.rahul@gmail.com">eoffice.rahul@gmail.com</a>
+    </p>
+
+    <div class="footer">
+      <a href="./terms.html">Terms &amp; Disclaimer</a>
+    </div>
+  </main>
+</body>
+</html>
