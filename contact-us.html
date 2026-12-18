@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us – RD - Daily Expense Manager</title>
+  <style>
+    :root {
+      --bg: #F6F4EC;
+      --surface: #FFFEFA;
+      --surface-alt: #F9F8F2;
+      --ink: #25352D;
+      --green: #244F3C;
+      --green-hover: #1B3D2E;
+      --muted: #6E786E;
+      --border: #E5E5DA;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    .card {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      color: var(--green);
+      font-size: 26px;
+    }
+    .meta {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    h2 {
+      margin: 24px 0 10px;
+      color: var(--green);
+      font-size: 17px;
+    }
+    p {
+      font-size: 15px;
+      margin: 0 0 12px;
+    }
+    a { color: var(--green); }
+
+    .email-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 18px 0 22px;
+    }
+    .email-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--muted);
+      font-weight: 700;
+    }
+    .email-addr {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      text-decoration: none;
+      word-break: break-all;
+    }
+    .btn-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--green);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover {
+      background: var(--green-hover);
+    }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+    .btn-secondary:hover {
+      background: var(--bg);
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 8px;
+    }
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 5px;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 14.5px;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--green);
+    }
+    textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    .tips {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-top: 20px;
+    }
+    .tips ul {
+      margin: 6px 0 0;
+      padding-left: 18px;
+      font-size: 14px;
+      color: var(--ink);
+    }
+    .tips li {
+      margin-bottom: 4px;
+    }
+
+    .footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Contact Us</h1>
+    <p class="meta">
+      App: <strong>RD - Daily Expense Manager</strong> &bull;
+      Developer: <strong>huslter</strong>
+    </p>
+
+    <p>
+      Have a question, feature suggestion, or need help with backup, PDF reports, or categories?
+      Reach out directly by email and we will get back to you as soon as possible.
+    </p>
+
+    <div class="email-box">
+      <div>
+        <div class="email-label">Support Email</div>
+        <a id="supportEmail" class="email-addr" href="mailto:your-email@example.com">
+          your-email@example.com
+        </a>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="mailto:your-email@example.com?subject=RD%20Daily%20Expense%20Manager%20Support">
+          Send Email
+        </a>
+        <button type="button" id="copyBtn" class="btn btn-secondary">
+          Copy Email
+        </button>
+      </div>
+    </div>
+
+    <h2>Quick Message</h2>
+    <p style="font-size: 14px; color: var(--muted);">
+      Fill in the details below to open a pre-filled message in your email app.
+    </p>
+
+    <form id="contactForm">
+      <div>
+        <label for="topic">Topic</label>
+        <select id="topic" name="topic">
+          <option value="General Support">General Support</option>
+          <option value="Bug Report">Bug Report</option>
+          <option value="Feature Request">Feature Request</option>
+          <option value="Backup / Restore Help">Backup / Restore Help</option>
+          <option value="Feedback">Feedback</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="name">Your Name (Optional)</label>
+        <input id="name" name="name" type="text" placeholder="Enter your name" />
+      </div>
+
+      <div>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required placeholder="Describe your question, issue, or suggestion..."></textarea>
+      </div>
+
+      <div>
+        <button type="submit" class="btn btn-primary">Open in Email App</button>
+      </div>
+    </form>
+
+    <div class="tips">
+      <div class="email-label">Helpful details for faster support</div>
+      <ul>
+        <li>Your Android device model and Android version</li>
+        <li>What you were doing when the issue occurred</li>
+        <li>Screenshots (if applicable) — please avoid sharing sensitive personal receipts</li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      <a href="./privacy-policy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms &amp; Disclaimer</a>
+    </div>
+  </main>
+
+  <script>
+    const SUPPORT_EMAIL = 'your-email@example.com';
+
+    const copyBtn = document.getElementById('copyBtn');
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard?.writeText(SUPPORT_EMAIL).then(() => {
+        copyBtn.textContent = 'Copied!';
+        setTimeout(() => { copyBtn.textContent = 'Copy Email'; }, 1800);
+      });
+    });
+
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const topic = document.getElementById('topic').value;
+      const name = document.getElementById('name').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      const subject = `[RD - Daily Expense Manager] ${topic}`;
+      const bodyLines = [
+        name ? `Name: ${name}` : null,
+        `Topic: ${topic}`,
+        '',
+        message,
+      ].filter((line) => line !== null).join('\n');
+
+      window.location.href =
+        `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyLines)}`;
+    });
+  </script>
+</body>
+</html>
