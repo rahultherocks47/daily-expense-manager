@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms &amp; Disclaimer – RD - Daily Expense Manager</title>
+  <style>
+    :root {
+      --bg: #F6F4EC;
+      --surface: #FFFEFA;
+      --ink: #25352D;
+      --green: #244F3C;
+      --muted: #6E786E;
+      --border: #E5E5DA;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    .card {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      color: var(--green);
+      font-size: 26px;
+    }
+    .meta {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    h2 {
+      margin: 22px 0 8px;
+      color: var(--green);
+      font-size: 17px;
+    }
+    p {
+      font-size: 15px;
+      margin: 0 0 10px;
+    }
+    a { color: var(--green); }
+    .footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Terms &amp; Disclaimer</h1>
+    <p class="meta">
+      App: <strong>RD - Daily Expense Manager</strong> &bull;
+      Developer: <strong>huslter</strong> &bull;
+      Effective Date: December 18, 2026
+    </p>
+
+    <h2>1. Acceptance of Terms</h2>
+    <p>
+      By downloading or using <strong>RD - Daily Expense Manager</strong>, you agree to these
+      Terms &amp; Disclaimer. If you do not agree, please discontinue use of the app.
+    </p>
+
+    <h2>2. Personal Record-Keeping &amp; Accuracy</h2>
+    <p>
+      <strong>RD - Daily Expense Manager</strong> is designed for personal, day-to-day expense
+      logging, budget tracking, milk delivery tracking, and generating summary A4 PDF reports.
+      All totals, averages, and reports are calculated solely from the entries and settings you
+      provide. This app does not provide financial, accounting, or tax advice. Please verify
+      important figures independently before using them for official or financial purposes.
+    </p>
+
+    <h2>3. Local Data Storage &amp; Backups</h2>
+    <p>
+      The app operates offline-first and stores your expense logs, custom categories, settings,
+      and attached receipt photo slips locally on your device. Because we do not host your data
+      on external servers, you are solely responsible for creating and safeguarding your own
+      JSON backups using the app's Backup &amp; Restore feature. Uninstalling the app, clearing
+      app data, or losing your device may permanently erase unbacked-up records.
+    </p>
+
+    <h2>4. Permitted Use</h2>
+    <p>
+      You may use this app for personal, non-commercial purposes. You may not copy, modify,
+      reverse-engineer, or redistribute the app or its bundled assets without permission.
+    </p>
+
+    <h2>5. Disclaimer of Warranties &amp; Limitation of Liability</h2>
+    <p>
+      The app is provided "as is" and "as available" without warranties of any kind, express or
+      implied. <strong>huslter</strong> is not liable for any data loss, calculation
+      discrepancies, missed entries, or any direct or indirect damages arising from the use of,
+      or inability to use, the app.
+    </p>
+
+    <h2>6. Updates to These Terms</h2>
+    <p>
+      These Terms &amp; Disclaimer may be updated periodically. Any changes will be reflected on
+      this page with a revised effective date.
+    </p>
+
+    <h2>7. Contact</h2>
+    <p>
+      For feedback, questions, or support, contact:<br />
+      <strong>huslter</strong><br />
+      Email: <a href="mailto:eoffice.rahul@gmail.com">eoffice.rahul@gmail.com</a>
+    </p>
+
+    <div class="footer">
+      <a href="./privacy-policy.html">Privacy Policy</a>
+    </div>
+  </main>
+</body>
+</html>
